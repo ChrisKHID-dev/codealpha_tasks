@@ -4,10 +4,10 @@ Four data science projects in Python, completed for the CodeAlpha internship. Ea
 
 | Project | Question | Main result |
 |---|---|---|
-| [Iris flower classification](iris_flowers_classification/iris_flowers_classification.ipynb) | Can we identify an iris species from its measurements? | 91.1% accuracy on 45 unseen flowers (logistic regression) |
-| [Unemployment analysis](unemployment_analysis/unemployment_in_india.ipynb) | How did Covid-19 affect unemployment in India? | The rate rose from an average of 7.6% before Covid to 23.8% in April and May 2020 |
-| [Car price prediction](car_price_prediction/car_price_prediction.ipynb) | What is a used car worth? | R² of 0.91 on 50 unseen cars, with an average error of about 15% |
-| [Sales prediction](sales_prediction/sales_prediction.ipynb) | How does advertising spend relate to sales? | R² of 0.994 on 50 unseen markets, on an unusually tidy teaching dataset |
+| [Iris flower classification](CodeAlpha_IrisFlowersClassification/iris_flowers_classification.ipynb) | Can we identify an iris species from its measurements? | 91.1% accuracy on 45 unseen flowers (logistic regression) |
+| [Unemployment analysis](CodeAlpha_UnemploymentAnalysis/unemployment_in_india.ipynb) | How did Covid-19 affect unemployment in India? | The rate rose from an average of 7.6% before Covid to 23.8% in April and May 2020 |
+| [Car price prediction](CodeAlpha_CarPricePrediction/car_price_prediction.ipynb) | What is a used car worth? | R² of 0.91 on 50 unseen cars, with an average error of about 15% |
+| [Sales prediction](CodeAlpha_SalesPrediction/sales_prediction.ipynb) | How does advertising spend relate to sales? | R² of 0.994 on 50 unseen markets, on an unusually tidy teaching dataset |
 
 ## Key findings
 
